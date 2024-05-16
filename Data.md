@@ -3,6 +3,7 @@
 - Data allows you to store data in byte[] form in blocks called profiles. Each profile is a Dictionary with the key as a string and the value as a byte[].
 The default profile will be 0 if you want to Load or Save in another profile you will need to call the `ChangeProfile` function.
 ### Use
+- Initialize data when loading the game: `GameData.Init()`
 - Change Profile: `GameData.ChangeProfile(int profile)`
 - Load Data: `GameData.Load()` Load all data from file for game, data will be loaded automatically when starting the game
 - Get Data: `GameData.Get("KEY", valueDefault);` use similar to PlayerPrefs
