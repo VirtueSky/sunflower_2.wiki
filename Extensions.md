@@ -1,5 +1,5 @@
 # Some extensions
-- Open tab `Extensions` in `Unity-Common Control Panel`
+- Open tab `Extensions` in `Unity-Common Control Panel` (`Alt + 1`)
 
 ![Unity_ZYcT6jCK3H](https://github.com/VirtueSky/sunflower/assets/102142404/1f34dd54-745a-4f40-88a1-54e7e491faea)
 
