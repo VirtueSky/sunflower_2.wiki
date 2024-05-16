@@ -3,7 +3,9 @@
 ### Use
 - Open `AdSetting`: Open tab Advertising in Unity-Common Control Panel
 
-![Unity_kL94kjBl5G](https://github.com/wolf-package/unity-common/assets/102142404/57e1090a-9d9d-44c4-ab4e-d62bac2cf38f)
+
+![Unity_nuKYp6KGag](https://github.com/wolf-package/unity-common/assets/102142404/be1277e6-15ab-4940-b7f3-b2577ae22525)
+
 
 - Here, select `Ad Network` and enter the ad unit id you want to use, don't forget add `Define Symbol`.
 - If you use `Runtime auto init`, `Advertising` will be created automatically when you load the scene. Conversely, you would attach `Advertising` to the GameObject in the scene so that the ads can be loaded
