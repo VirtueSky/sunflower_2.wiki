@@ -1,0 +1,13 @@
+### Introduction
+- Using [Unity.Serialization](https://docs.unity3d.com/Packages/com.unity.serialization@3.1/manual/index.html) to serialize binary data
+- Data allows you to store data in byte[] form in blocks called profiles. Each profile is a Dictionary with the key as a string and the value as a byte[].
+The default profile will be 0 if you want to Load or Save in another profile you will need to call the `ChangeProfile` function.
+### Use
+- Change Profile: `GameData.ChangeProfile(int profile)`
+- Load Data: `GameData.Load()` Load all data from file for game, data will be loaded automatically when starting the game
+- Get Data: `GameData.Get("KEY", valueDefault);` use similar to PlayerPrefs
+- Set Data: `GameData.Set("KEY", value);` use similar to PlayerPrefs
+- Save Data: `GameData.Save()` data will be automatically saved when quit game or pause game.
+- Has Key: `GameData.HasKey(string key)` to check if the profile has a key,
+- DeleteKey: `GameData.DeleteKey(string key)`to delete the key from the profile
+- DeleteAll: `GameData.DeleteAll()` to delete the entire key
