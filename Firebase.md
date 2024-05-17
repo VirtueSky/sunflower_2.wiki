@@ -63,3 +63,24 @@ Example
     }
 
 ```
+
+### Analytic 
+
+- (Add `Define symbol` to use remote config - `VIRTUESKY_FIREBASE`, `VIRTUESKY_FIREBASE_ANALYTIC`)
+
+
+Example
+
+```csharp
+
+    void OnClickShop()
+    {
+        AppTracking.FirebaseAnalyticTrack("On_Click_Shop");
+    }
+
+    void OnStartLevel1()
+    {
+        AppTracking.FirebaseAnalyticTrack("On_Start_Level", "level", "1");
+    }
+
+```
