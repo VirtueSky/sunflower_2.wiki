@@ -108,6 +108,7 @@ public class HandlePurchaseIap : MonoBehaviour
 ```
 
 - Note: Example 1 is typically used to handle the user interface after a successful or failed purchase and cannot handle restore purchase. Therefore, you should use example 2 to handle logic for tasks such as removing ads, unlocking skins,...
+
 - Check to see if the product has been purchased (only applies to Non-Consumable items)
 ```csharp
 
