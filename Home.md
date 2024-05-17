@@ -17,4 +17,5 @@
 - [Scripting Define Symbols](https://github.com/wolf-package/unity-common/wiki/Scripting-Define-Symbols)
 - [Extensions](https://github.com/wolf-package/unity-common/wiki/Extensions)
 - [In App Review](https://github.com/wolf-package/unity-common/wiki/In-App-Review-(Rate-and-review))
+- [Prime tween](https://github.com/KyryloKuzyk/PrimeTween)
 - [Vibration](https://github.com/wolf-package/unity-common/wiki/Vibration)
