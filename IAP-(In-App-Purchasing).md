@@ -108,7 +108,7 @@ public class HandlePurchaseIap : MonoBehaviour
 ```
 
 - Note: Example 1 is typically used to handle the user interface after a successful or failed purchase and cannot handle restore purchase. Therefore, you should use example 2 to handle logic for tasks such as removing ads, unlocking skins,...
-- Check to see if the product has been purchased
+- Check to see if the product has been purchased (only applies to Non-Consumable items)
 ```csharp
 
     public Button buttonRemoveAds;
@@ -133,3 +133,13 @@ On Android restore purchase will be called automatically when you reinstall the 
 
 When the restore is successful, it will automatically call the successful purchase callback of each item for further processing for the user
 
+```csharp
+
+    public void OnClickRestorePurchase()
+    {
+#if UNITY_IOS
+        IapManager.Instance.RestorePurchase();
+#endif
+    }
+
+```
