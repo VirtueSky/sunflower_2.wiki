@@ -18,17 +18,17 @@
 
     public void ShowBanner()
     {
-        Advertising.Instance.ShowBanner();
+        Advertising.BannerAd.Show();
     }
 
     public void HideBanner()
     {
-        Advertising.Instance.HideBanner();
+        Advertising.BannerAd.HideBanner();
     }
 
     public void ShowInter()
     {
-        Advertising.Instance.ShowInterstitial().OnCompleted(() =>
+        Advertising.InterstitialAd.Show().OnCompleted(() =>
         {
             // handle show inter completed
         });
@@ -36,7 +36,7 @@
 
     public void ShowReward()
     {
-        Advertising.Instance.ShowReward().OnCompleted(() =>
+        Advertising.RewardAd.Show().OnCompleted(() =>
         {
             // handle show reward completed
         }).OnSkipped(() =>
@@ -47,12 +47,12 @@
 
     public void ShowRewardInter()
     {
-        Advertising.Instance.ShowRewardedInterstitial().OnCompleted(() => { });
+        Advertising.RewardedInterstitialAd.Show().OnCompleted(() => { });
     }
 
     public void ShowAppOpen()
     {
-        Advertising.Instance.ShowAppOpen();
+        Advertising.AppOpenAd.Show();
     }
 
 ```
