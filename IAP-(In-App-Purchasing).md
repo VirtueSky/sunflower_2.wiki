@@ -66,6 +66,7 @@
 
 ```
 - Example 2: You create a new script similar to the demo below. then attach it to LoadingScene
+(From version 1.1.1, `OnPurchaseSuccessEvent` and `OnPurchaseFailedEvent` will be called via `IapManager`)
 
 ```csharp
 
@@ -76,6 +77,9 @@ public class HandlePurchaseIap : MonoBehaviour
         DontDestroyOnLoad(this.gameObject);
         IapStatic.OnPurchaseSuccess += HandlePurchaseSuccess;
         IapStatic.OnPurchaseFailed += HandlePurchaseFailed;
+        // From version 1.1.1
+        IapManager.OnPurchaseSucceedEvent += HandlePurchaseSuccess;
+        IapManager.OnPurchaseFailedEvent += HandlePurchaseFailed;
     }
 
     void HandlePurchaseSuccess(string id)
