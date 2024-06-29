@@ -12,3 +12,5 @@ The default profile will be 0 if you want to Load or Save in another profile you
 - Has Key: `GameData.HasKey(string key)` to check if the profile has a key,
 - DeleteKey: `GameData.DeleteKey(string key)`to delete the key from the profile
 - DeleteAll: `GameData.DeleteAll()` to delete the entire key
+- Backup: `GameData.Backup()` Get raw byte[] of all data of profile
+- Restore: `GameData.Restore(byte[] bytes)` Load from byte[]
