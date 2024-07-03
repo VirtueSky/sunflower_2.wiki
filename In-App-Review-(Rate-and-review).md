@@ -10,7 +10,7 @@
 
     void RateAndReviewGame()
     {
-        RatingManager.Instance.RateAndReview();
+        RatingManager.RateAndReview();
     }
 
 ```
