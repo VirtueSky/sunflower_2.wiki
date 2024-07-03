@@ -16,23 +16,23 @@
 	    public const string ID_REMOVEADS = "com.test.removeads";
 	    public static IapDataProduct PurchaseRemoveads()
 	    {
-		return IapManager.Instance.PurchaseProduct(IapSettings.Instance.IapDataProducts[0]);
+		return IapManager.PurchaseProduct(IapSettings.Instance.IapDataProducts[0]);
 	    }
 
 	    public static bool IsPurchasedRemoveads()
 	    {
-		return IapManager.Instance.IsPurchasedProduct(IapSettings.Instance.IapDataProducts[0]);
+		return IapManager.IsPurchasedProduct(IapSettings.Instance.IapDataProducts[0]);
 	    }
 
 	    public const string ID_1000GEM = "com.test.1000gem";
 	    public static IapDataProduct Purchase1000Gem()
 	    {
-			return IapManager.Instance.PurchaseProduct(IapSettings.Instance.IapDataProducts[1]);
+			return IapManager.PurchaseProduct(IapSettings.Instance.IapDataProducts[1]);
 	    }
 
 	    public static bool IsPurchased1000Gem()
 	    {
-		return IapManager.Instance.IsPurchasedProduct(IapSettings.Instance.IapDataProducts[1]);
+		return IapManager.IsPurchasedProduct(IapSettings.Instance.IapDataProducts[1]);
 	    }
 
 	}
