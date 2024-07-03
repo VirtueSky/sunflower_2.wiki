@@ -32,54 +32,96 @@ Right-click folder > `Create` > `Unity-Common` > `Audio` > `SoundData` or create
     public SoundData music;
     private SoundCache _soundCache;
 
+    /// <summary>
+    /// Play sound fx
+    /// </summary>
     public void PlaySoundFX()
     {
-        _soundCache = AudioManager.Instance.PlaySfx(soundFX);
+        _soundCache = AudioManager.PlaySfx(soundFX);
+        // or
+        _soundCache = soundFX.PlaySfx();
     }
 
+    /// <summary>
+    /// Pause sound fx
+    /// </summary>
     public void PauseSoundFX()
     {
-        AudioManager.Instance.PauseSfx(_soundCache);
+        AudioManager.PauseSfx(_soundCache);
+        // or
+        _soundCache.PauseSfx();
     }
 
+    /// <summary>
+    /// Resume sound fx
+    /// </summary>
     public void ResumeSoundFX()
     {
-        AudioManager.Instance.ResumeSfx(_soundCache);
+        AudioManager.ResumeSfx(_soundCache);
+        // or
+        _soundCache.ResumeSfx();
     }
 
+    /// <summary>
+    /// Finish sound fx
+    /// </summary>
     public void FinishSoundFX()
     {
-        AudioManager.Instance.FinishSfx(_soundCache);
+        AudioManager.FinishSfx(_soundCache);
+        // or
+        _soundCache.FinishSfx();
     }
 
+    /// <summary>
+    /// Stop sound fx
+    /// </summary>
     public void StopSoundFX()
     {
-        AudioManager.Instance.StopSfx(_soundCache);
+        AudioManager.StopSfx(_soundCache);
+        // or
+        _soundCache.StopSfx();
     }
 
+    /// <summary>
+    /// Stop all sound fx
+    /// </summary>
     public void StopAllSoundFX()
     {
-        AudioManager.Instance.StopAllSfx();
+        AudioManager.StopAllSfx();
     }
 
+    /// <summary>
+    /// Play music
+    /// </summary>
     public void PlayMusic()
     {
-        AudioManager.Instance.PlayMusic(music);
+        AudioManager.PlayMusic(music);
+        // or
+        music.PlayMusic();
     }
 
+    /// <summary>
+    /// Pause music
+    /// </summary>
     public void PauseMusic()
     {
-        AudioManager.Instance.PauseMusic();
+        AudioManager.PauseMusic();
     }
 
+    /// <summary>
+    /// Resume music
+    /// </summary>
     public void ResumeMusic()
     {
-        AudioManager.Instance.ResumeMusic();
+        AudioManager.ResumeMusic();
     }
 
+    /// <summary>
+    /// Stop music
+    /// </summary>
     public void StopMusic()
     {
-        AudioManager.Instance.StopMusic();
+        AudioManager.StopMusic();
     }
 
 ```
