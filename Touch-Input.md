@@ -3,6 +3,9 @@
 ## Use
 - Attach `TouchInputManager` to the scene and click create `InputEvent`
 
+![Screenshot 2024-07-05 140313](https://github.com/wolf-package/unity-common/assets/126542083/e280f50d-dd97-4f21-882e-02f28c850c3e)
+
+
 - Demo script uses `TouchInputManager` (move gameobject cube by touch or mouse)
 
 ```csharp
