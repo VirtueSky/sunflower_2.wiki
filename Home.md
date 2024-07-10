@@ -23,6 +23,6 @@
 - [Common.Transform](https://github.com/wolf-package/unity-common/wiki/Common.Transform)
 - [Common.Spine](https://github.com/wolf-package/unity-common/wiki/Common.Spine)
 - [Common.Colors](https://github.com/wolf-package/unity-common/wiki/Common.Colors)
-- [Common.Animancer](https://github.com/wolf-package/unity-common/wiki/Common.Colors)
+- [Common.Animancer](https://github.com/wolf-package/unity-common/wiki/Common.Animancer)
 - [Common.Physic](https://github.com/wolf-package/unity-common/wiki/Common.Physic)
 - [Common.Tag](https://github.com/wolf-package/unity-common/wiki/Common.Tag)
