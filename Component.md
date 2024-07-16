@@ -175,3 +175,9 @@ void InitTargetTime(int year, int month, int day, int hour, int minute, int seco
 ```csharp
 TimeSpan GetTimeRemaining()
 ```
+
+### `FollowTargetComponent`
+
+- Support this game object follow to the target game object
+- Follow types including: SetPosition, Lerp, SmoothDamp
+- Follow direction included: XYZ, XY, XZ, YZ, X, Y, Z
