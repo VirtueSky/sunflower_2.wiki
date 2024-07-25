@@ -17,56 +17,36 @@
             TouchInputManager.InputEventTouchStationary += StationTouch;
             TouchInputManager.InputEventTouchCancel += CancelTouch;
 
-            TouchInputManager.InputEventMouseDown += MouseDown;
-            TouchInputManager.InputEventMouseUp += MouseUp;
-            TouchInputManager.InputEventMouseUpdate += MouseUpdate;
         }
 
         #region Touch
 
-        private void StartTouch(Touch touch)
+        private void StartTouch(Vector3 v3)
         {
-            Debug.Log($"start: {touch.position}");
+            Debug.Log($"start: {v3}");
         }
 
-        private void MoveTouch(Touch touch)
+        private void MoveTouch(Vector3 v3)
         {
-            Debug.Log($"move: {touch.position}");
+            Debug.Log($"move: {v3}");
         }
 
-        private void EndTouch(Touch touch)
+        private void EndTouch(Vector3 v3)
         {
-            Debug.Log($"end: {touch.position}");
+            Debug.Log($"end: {v3}");
         }
 
-        private void StationTouch(Touch touch)
+        private void StationTouch(Vector3 v3)
         {
-            Debug.Log($"station: {touch.position}");
+            Debug.Log($"station: {v3}");
         }
 
-        private void CancelTouch(Touch touch)
+        private void CancelTouch(Vector3 v3)
         {
-            Debug.Log($"cancel: {touch.position}");
-        }
-
-        #endregion
-
-        #region Mouse
-
-        private void MouseDown(Vector3 v3)
-        {
-            Debug.Log($"mouse down: {v3}");
-        }
-
-        private void MouseUpdate(Vector3 v3)
-        {
-            Debug.Log($"mouse update: {v3}");
-        }
-
-        private void MouseUp(Vector3 v3)
-        {
-            Debug.Log($"mouse up: {v3}");
+            Debug.Log($"cancel: {v3}");
         }
 
         #endregion
+
+     
 ```
