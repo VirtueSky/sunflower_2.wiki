@@ -17,6 +17,7 @@
 - [Extensions](https://github.com/wolf-package/unity-common/wiki/Extensions)
 - [In App Review](https://github.com/wolf-package/unity-common/wiki/In-App-Review-(Rate-and-review))
 - [Prime Tween](https://github.com/KyryloKuzyk/PrimeTween)
+- [GameService](https://github.com/wolf-package/unity-common/wiki/GameService)
 - [Touch Input](https://github.com/wolf-package/unity-common/wiki/Touch-Input)
 - [Vibration](https://github.com/wolf-package/unity-common/wiki/Vibration)
 - [Common](https://github.com/wolf-package/unity-common/wiki/Common)
