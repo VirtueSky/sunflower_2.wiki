@@ -11,3 +11,45 @@
 
 ![Screenshot 2024-07-29 175748](https://github.com/user-attachments/assets/e64fee33-33d0-40eb-923d-1aeb0363b20b)
 
+- Demo script
+
+```csharp
+    public StatusLogin statusLogin = StatusLogin.NotLoggedIn;
+    public string serverCode = "";
+
+    private void OnEnable()
+    {
+#if UNITY_ANDROID
+        GooglePlayGamesAuthentication.StatusLoginEvent += OnStatusLogin;
+        GooglePlayGamesAuthentication.ServerCodeEvent += OnServerCode;
+#endif
+#if UNITY_IOS
+        AppleAuthentication.StatusLoginEvent += OnStatusLogin;
+        AppleAuthentication.ServerCodeEvent += OnServerCode;
+#endif
+    }
+
+    [Button]
+    public void Login()
+    {
+#if UNITY_ANDROID
+        GooglePlayGamesAuthentication.Login();
+#endif
+#if UNITY_IOS
+        AppleAuthentication.Login();
+#endif
+    }
+
+    private void OnServerCode(string obj)
+    {
+        serverCode = obj;
+    }
+
+    private void OnStatusLogin(StatusLogin obj)
+    {
+        statusLogin = obj;
+    }
+```
+- After calling `Login`, `statusLogin` returns the result
+   - `Successful`: Login successful and `serverCode` has value
+   - `Failed`: Login failed and `serverCode` is empty
