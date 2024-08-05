@@ -1,12 +1,13 @@
 ### Introduction
 ```mermaid
 flowchart LR
-    Unity.Serialization{Unity.Serialization} --> W(Write) & R(Read)
+    Unity.Serialization{Unity.Serialization} --> W(Write) & R(Read) 
     click Unity.Serialization "https://docs.unity3d.com/Packages/com.unity.serialization@3.1/manual/index.html" _blank
     Data[("Data \n Profile 0\n .\n.\n.\n Profile N \n Dictionary&ltstring,byte[]>")] --> |Default use profile 0| ChangeProfile(ChangeProfile) 
     Data --> |Auto save on Application pause or quit| SaveToFile(SaveToFile)--> Unity.Serialization
     Data --> |Auto load when startup| LoadFromFile(LoadFromFile)--> Unity.Serialization
     Data --> Get(Get&lt;T>) & Set(Set&ltT>) & DeleteKey(DeleteKey) & HasKey(HasKey) & DeleteAll(DeleteAll)
+    File{{File Data}} --- W & R
 ```
 - Using [Unity.Serialization](https://docs.unity3d.com/Packages/com.unity.serialization@3.1/manual/index.html) to serialize binary data
 - Data allows you to store data in byte[] form in blocks called profiles. Each profile is a Dictionary with the key as a string and the value as a byte[].
