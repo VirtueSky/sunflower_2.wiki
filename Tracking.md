@@ -16,4 +16,47 @@
     }
 ```
 ## Adjust Tracking
+
+![Screenshot 2024-08-14 112532](https://github.com/user-attachments/assets/d73a273a-2290-400a-911a-2b980969abb4)
+
+
+- Open tab `Adjust` in Unity-Common control panel to install Adjust sdk and add define symbols
+- Create `AdjustSetting` and enter `AppToken`
+- Init `Adjust Start Tracking`
+```csharp
+    private void Start()
+    {
+        AppTracking.StartTrackingAdjust();
+    }
+```
+- Tracking 
+```csharp
+    public void StartGame()
+    {
+        AdjustTracking.TrackEvent("sawdsfawf");
+    }
+```
+
 ## AppsFlyer Tracking
+
+- Open tab `AppsFlyer` in Unity-Common control panel to install AppsFlyer sdk and add define symbols
+- Create `AppsFlyerSetting` and enter `DevKey`
+- Init `AppsFlyer Start Tracking`
+```csharp
+    private void Start()
+    {
+        AppTracking.StartTrackingAppsFlyer();
+    }
+```
+- Tracking
+```csharp
+    public void StartLevel(int level)
+    {
+        AppsFlyerTracking.TrackEvent("StartLevel", "Level", level.ToString());
+    }
+
+    public void ClickButton()
+    {
+        AppsFlyerTracking.TrackEvent("ClickButton");
+    }
+```
