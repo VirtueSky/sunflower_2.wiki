@@ -1,5 +1,8 @@
 ### Remote Config 
 
+![Screenshot 2024-08-14 111356](https://github.com/user-attachments/assets/d4e5caec-39a6-4d2b-ac6c-551bb7e9a648)
+
+- Open tab `Firebase` in Unity-Common Control Panel to install remote config and add define sysbols
 - (Add `Define symbol` to use remote config - `VIRTUESKY_FIREBASE`, `VIRTUESKY_FIREBASE_REMOTECONFIG`)
 
 - Attach `FirebaseRemoteConfigManager` to scene (don't destroy). Please add a `Remote Config Data` to the list, then enter the key, select the corresponding data type (int, bool, string), enter the default value. Finally, click `Generate Remote Data` when you have finished setup.
