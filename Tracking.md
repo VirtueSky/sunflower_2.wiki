@@ -1,3 +1,3 @@
-## Firebase Analytic
-## Adjust
-## AppsFlyer
+## Firebase Analytic Tracking
+## Adjust Tracking
+## AppsFlyer Tracking
