@@ -39,6 +39,8 @@
 
 ## AppsFlyer Tracking
 
+![Screenshot 2024-08-14 113002](https://github.com/user-attachments/assets/5a689d32-f35b-4105-afcd-23bad77b826a)
+
 - Open tab `AppsFlyer` in Unity-Common control panel to install AppsFlyer sdk and add define symbols
 - Create `AppsFlyerSetting` and enter `DevKey`
 - Init `AppsFlyer Start Tracking`
