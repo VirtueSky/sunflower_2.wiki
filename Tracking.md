@@ -1,64 +1,86 @@
-## Firebase Analytic Tracking
+## Firebase Analytics Tracking
 
-![Screenshot 2024-08-14 111356](https://github.com/user-attachments/assets/92031d4e-dbcb-438c-84e3-0006a4a4c1e1)
+- Install Firebase Analytics and add define symbols
 
-- Open tab `Firebase` in Unity-Common control panel to install firebase analytics and define symbols
-- Tracking 
+![Screenshot 2024-09-04 174221](https://github.com/user-attachments/assets/36726048-685e-46c0-9ea5-2d82f48c774d)
+
+
+![Screenshot 2024-08-14 103345](https://github.com/user-attachments/assets/0546b35b-ad4a-4142-9282-6311c9b9fc47)
+
+
+
+- Create scriptable tracking firebase from sunflower control panel
+(or `right click` -> `Sunflower` -> `Tracking Event` -> `Firebase Analytic`)
+
+![Screenshot 2024-02-28 152556](https://github.com/VirtueSky/sunflower/assets/102142404/801ed6cf-c73c-4574-8b1b-71fcee98cfe1)
+
+- Has scriptable log event no parameter and scriptable log event (1,2,3,4,5,6) parameter
+- You need to fill in `Event Name` and `Parameter Name` (for scriptable log event has parameter)
+- Tracking event
+
 ```csharp
-    public void StartLevel(int level)
+
+    public TrackingFirebaseNoParam logEventStartGame;
+    public TrackingFirebaseOneParam logEventWinLevel;
+
+    void StartGame()
     {
-        FirebaseTracking.TrackEvent("StartLevel", "Level", level.ToString());
+        logEventStartGame.TrackEvent();
     }
 
-    public void ClickButton()
+    void WinLevel(string levelName)
     {
-        FirebaseTracking.TrackEvent("ClickButton");
+        logEventWinLevel.TrackEvent(levelName);
     }
+
 ```
 ## Adjust Tracking
+- Open tab `Adjust` in Sunflower Control Panel to install adjust sdk and add define symbol
+- Create `AdjustSettings` and enter `AppToken`
+- Create `scriptable tracking adjust`
 
-![Screenshot 2024-08-14 112532](https://github.com/user-attachments/assets/d73a273a-2290-400a-911a-2b980969abb4)
+![Screenshot 2024-09-04 175512](https://github.com/user-attachments/assets/b0fb9fad-dcf1-45dd-8419-21c9d183a55b)
 
 
-- Open tab `Adjust` in Unity-Common control panel to install Adjust sdk and add define symbols
-- Create `AdjustSetting` and enter `AppToken`
-- Init `Adjust Start Tracking`
+- Init start tracking adjust
 ```csharp
     private void Start()
     {
         AppTracking.StartTrackingAdjust();
     }
 ```
-- Tracking 
+- Tracking event
 ```csharp
-    public void StartGame()
+    public TrackingAdjust trackingStartGame;
+
+    void TrackingStartGame()
     {
-        AdjustTracking.TrackEvent("sawdsfawf");
+        trackingStartGame.TrackEvent();
     }
 ```
 
+
 ## AppsFlyer Tracking
-
-![Screenshot 2024-08-14 113002](https://github.com/user-attachments/assets/5a689d32-f35b-4105-afcd-23bad77b826a)
-
-- Open tab `AppsFlyer` in Unity-Common control panel to install AppsFlyer sdk and add define symbols
+- Open tab `AppsFlyer` in Sunflower Control Panel to install AppsFlyer sdk and add define symbol
 - Create `AppsFlyerSetting` and enter `DevKey`
-- Init `AppsFlyer Start Tracking`
+- Create `Scriptable Tracking AppsFlyer`
+
+![Screenshot 2024-09-04 175522](https://github.com/user-attachments/assets/a88b581b-6644-4cb4-a9b5-f665a60096a1)
+
+
+- Init start tracking appsflyer
 ```csharp
     private void Start()
     {
         AppTracking.StartTrackingAppsFlyer();
     }
 ```
-- Tracking
+- Tracking event
 ```csharp
-    public void StartLevel(int level)
-    {
-        AppsFlyerTracking.TrackEvent("StartLevel", "Level", level.ToString());
-    }
+    public TrackingAppsFlyerNoParam trackingStartGame;
 
-    public void ClickButton()
+    void TrackingStartGame()
     {
-        AppsFlyerTracking.TrackEvent("ClickButton");
+        trackingStartGame.TrackEvent();
     }
 ```
