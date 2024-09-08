@@ -4,7 +4,7 @@
 - [BaseMono](https://github.com/wolf-package/unity-common/wiki/BaseMono)
 - [App](https://github.com/wolf-package/unity-common/wiki/App)
 - [Advertising](https://github.com/wolf-package/unity-common/wiki/Advertising)
-- [IAP](https://github.com/wolf-package/unity-common/wiki/IAP-(In-App-Purchasing))
+- [IAP (In-App-Purchasing)](https://github.com/wolf-package/unity-common/wiki/IAP-(In-App-Purchasing))
 - [Asset Finder](https://github.com/wolf-package/unity-common/wiki/Asset-Finder)
 - [Audio](https://github.com/wolf-package/unity-common/wiki/Audio)
 - [Data](https://github.com/wolf-package/unity-common/wiki/Data)
