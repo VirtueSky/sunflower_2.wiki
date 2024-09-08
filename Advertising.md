@@ -1,5 +1,5 @@
 ### What
-- Support for Max and Admob
+- Support for Max, Admob and IronSource
 ### Use
 - Open `AdSetting`: Open tab `Advertising` in `Magic Panel`
 
