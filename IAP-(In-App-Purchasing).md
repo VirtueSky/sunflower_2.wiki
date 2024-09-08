@@ -1,5 +1,5 @@
 ### Setup
-- Open tab `In App Purchase` in `Unity-Common Control Panel`
+- Open tab `In App Purchase` in `Magic Panel`
 
 ![Screenshot 2024-05-17 100316](https://github.com/wolf-package/unity-common/assets/102142404/5f1ee4c8-5814-419c-91f3-c4e43b0b5d6e)
 
