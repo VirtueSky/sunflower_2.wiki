@@ -1,7 +1,7 @@
 ### What
 - Support for Max and Admob
 ### Use
-- Open `AdSetting`: Open tab `Advertising` in `Unity-Common Control Panel`
+- Open `AdSetting`: Open tab `Advertising` in `Magic Panel`
 
 
 ![Unity_nuKYp6KGag](https://github.com/wolf-package/unity-common/assets/102142404/be1277e6-15ab-4940-b7f3-b2577ae22525)
