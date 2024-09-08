@@ -15,7 +15,7 @@ Use Pool for spawning `SoundComponents` (with `AudioSource` attached)
 - Create `SoundData`
 `SoundData` contains `AudioClip`, and `loop`, `volume`, `fade music` parameters for customization
 
-Right-click folder > `Create` > `Unity-Common` > `Audio` > `SoundData` or create from Unity-Common Control Panel 
+Right-click folder > `Create` > `Unity-Common` > `Audio` > `SoundData` or create from `Magic Panel`
 
 ![Screenshot 2024-05-17 110442](https://github.com/wolf-package/unity-common/assets/102142404/50547768-9df5-47dd-98b9-be0e29a377d9)
 
