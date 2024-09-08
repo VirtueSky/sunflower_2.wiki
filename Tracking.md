@@ -10,7 +10,7 @@
 
 
 - Create scriptable tracking firebase from sunflower control panel
-(or `right click` -> `Sunflower` -> `Tracking Event` -> `Firebase Analytic`)
+(or `right click` -> `Sunflower2` -> `Tracking Event` -> `Firebase Analytic`)
 
 ![Screenshot 2024-02-28 152556](https://github.com/VirtueSky/sunflower/assets/102142404/801ed6cf-c73c-4574-8b1b-71fcee98cfe1)
 
