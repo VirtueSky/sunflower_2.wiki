@@ -4,7 +4,7 @@
 
 # Use
 
-- Open tab `Scripting Define Symbols` in `Unity-Common Control Panel` (`Alt + 1`)
+- Open tab `Scripting Define Symbols` in `Magic Panel` (`Alt + 1`)
     + Here, you can `add` or `remove` flag define symbols`
 
 ![Screenshot 2024-02-28 144102](https://github.com/VirtueSky/sunflower/assets/102142404/2f472d87-fcd3-44f1-8d1a-a81bab86bd19)
