@@ -1,6 +1,6 @@
 ### Content
 
-- [Control Panel](https://github.com/wolf-package/unity-common/wiki/Control-Panel)
+- [Magic Panel](https://github.com/wolf-org/sunflower_2/wiki/Magic-Panel)
 - [BaseMono](https://github.com/wolf-package/unity-common/wiki/BaseMono)
 - [App](https://github.com/wolf-package/unity-common/wiki/App)
 - [Advertising](https://github.com/wolf-package/unity-common/wiki/Advertising)
