@@ -1,3 +1,4 @@
+(Note: From version 1.3.4, will use scriptable to tracking)
 ## Firebase Analytics Tracking
 
 - Install Firebase Analytics and add define symbols
