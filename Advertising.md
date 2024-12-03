@@ -56,3 +56,10 @@
     }
 
 ```
+
+### Note: If `Enable GDPR`
+
+- Android: Advertising will only be initialized after user consent allows requesting ads.
+- iOS: If ATT is authorized, GDPR compliance will be initialized, and advertising will only be initialized after user consent allows requesting ads.<br> If ATT is not authorized, GDPR compliance will not be initialized, and advertising will proceed without GDPR conditions.
+- When using GDPR, make sure you have [created the GDPR message in Admob](https://support.google.com/admob/answer/10113207?hl=vi)
+- Advertising is successfully initialized only when the Android logcat shows `currentAdClient: ...`
