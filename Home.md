@@ -11,6 +11,7 @@
 - [Component](https://github.com/wolf-package/unity-common/wiki/Component)
 - [Remote Config](https://github.com/wolf-package/unity-common/wiki/Remote-Config)
 - [Tracking](https://github.com/wolf-package/unity-common/wiki/Tracking)
+- [Localization](https://github.com/unity-package/sunflower_2/wiki/Localization)
 - [Level Editor](https://github.com/wolf-package/unity-common/wiki/Level-Editor)
 - [Object Pooling](https://github.com/wolf-package/unity-common/wiki/Object-Pooling)
 - [Register Package](https://github.com/wolf-package/unity-common/wiki/Register-Package)
