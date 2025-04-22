@@ -18,41 +18,68 @@
 
     public void ShowBanner()
     {
-        Advertising.BannerAd.Show();
+        Advertising.BannerAd(AdNetwork.Max).Show();
+        //  Advertising.BannerAd(AdNetwork.Admob).Show();
+        //  Advertising.BannerAd(AdNetwork.IronSource).Show();
     }
 
     public void HideBanner()
     {
-        Advertising.BannerAd.HideBanner();
+        Advertising.BannerAd(AdNetwork.Max).HideBanner();
+        // Advertising.BannerAd(AdNetwork.Admob).HideBanner();
+        // Advertising.BannerAd(AdNetwork.IronSource).HideBanner();
     }
 
     public void ShowInter()
     {
-        Advertising.InterstitialAd.Show().OnCompleted(() =>
+        Advertising.InterstitialAd(AdNetwork.Max).Show().OnCompleted(() =>
         {
             // handle show inter completed
         });
+
+        // Advertising.InterstitialAd(AdNetwork.Admob).Show().OnCompleted(() =>
+        // {
+        //     // handle show inter completed
+        // });
+        //
+        // Advertising.InterstitialAd(AdNetwork.IronSource).Show().OnCompleted(() =>
+        // {
+        //     // handle show inter completed
+        // });
     }
 
     public void ShowReward()
     {
-        Advertising.RewardAd.Show().OnCompleted(() =>
+        Advertising.RewardAd(AdNetwork.Max).Show().OnCompleted(() =>
         {
             // handle show reward completed
         }).OnSkipped(() =>
         {
             // handle skip reward
         });
+
+        // Advertising.RewardAd(AdNetwork.Admob).Show().OnCompleted(() =>
+        // {
+        //     // handle show reward completed
+        // }).OnSkipped(() =>
+        // {
+        //     // handle skip reward
+        // });
+        //
+        // Advertising.RewardAd(AdNetwork.IronSource).Show().OnCompleted(() =>
+        // {
+        //     // handle show reward completed
+        // }).OnSkipped(() =>
+        // {
+        //     // handle skip reward
+        // });
     }
 
-    public void ShowRewardInter()
-    {
-        Advertising.RewardedInterstitialAd.Show().OnCompleted(() => { });
-    }
 
     public void ShowAppOpen()
     {
-        Advertising.AppOpenAd.Show();
+        Advertising.AppOpenAd(AdNetwork.Max).Show();
+        Advertising.AppOpenAd(AdNetwork.Admob).Show();
     }
 
 ```
