@@ -11,7 +11,7 @@ It will be a little different from `System.Linq` that `Select` is replaced with 
 ## Benchmark
 ### Environment:
   - Unity 6000.0.44f1, Build Android IL2CPP
-  - Device Redmi Note 10S (Ram 8GB, CPU 2.05GHz, Android 13)
+  - Device Redmi Note 10S (Ram 8GB, CPU MediaTek Helio G95 - 2.05GHz, Android 13)
 ### Setup Test Time:
   - Array size N = 100000 (int)
   - Seed = 42
