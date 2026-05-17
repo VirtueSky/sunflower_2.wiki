@@ -37,6 +37,8 @@ At runtime, `IapManager` will automatically create the corresponding `IapDataPro
 
 #### 3. Configure Validate Purchase (IapSettings)
 
+<img width="1046" height="589" alt="Screenshot 2026-05-17 at 22 49 01" src="https://github.com/user-attachments/assets/03459462-efb8-40c6-8e0e-93839f339179" />
+
 Open `IapSettings` (via `Magic Panel` or find the asset in the Project window):
 - Enable `Is Validate Purchase` to validate receipts
 - Enter `Google Play Store Key`, then click `Obfuscator Key`
