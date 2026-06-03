@@ -1,9 +1,9 @@
-After inheriting from [BaseMono](https://github.com/VirtueSky/sunflower/blob/main/VirtueSky/Core/BaseMono.cs)
+After inheriting from [BaseMono](https://github.com/VirtueSky/sunflower_2/blob/main/Core/Runtime/BaseMono.cs)
 - `Tick()` Same `Update()`
 - `LateTick()` Same `LateUpdate`
 - `FixedTick()` Same `FixedUpdate`
 
-All class that inherit from `BaseMono` when called `Tick` (`LateTick` or `FixedTick`) will be updated at only one [MonoGlobal](https://github.com/VirtueSky/sunflower/blob/main/VirtueSky/Global/MonoGlobal.cs) (inherited from `Monobehaviour`).
+All class that inherit from `BaseMono` when called `Tick` (`LateTick` or `FixedTick`) will be updated at only one [MonoGlobal](https://github.com/VirtueSky/sunflower_2/blob/main/Core/Runtime/MonoGlobal.cs) (inherited from `Monobehaviour`).
 
 - [What is the benefit of one single MonoBehavior class?](https://stackoverflow.com/questions/66893467/what-is-the-benefit-of-one-single-monobehavior-class)
 
