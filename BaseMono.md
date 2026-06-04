@@ -64,7 +64,7 @@ public class Player : MonoBehaviour
         App.SubLateTick(CustomLateUpdate);
     }
 
-    private void OnDisable()
+    private void OnDestroy()
     {
         App.UnSubTick(CustomUpdate);
         App.UnSubFixedTick(CustomFixedUpdate);
